@@ -8,7 +8,7 @@ Sou estudante de **Ciência da Computação na UNIP** em Manaus e estagiário de
 
 No estágio trabalho com validação de firmware Android: testes funcionais e de regressão em atualizações OTA, análise de logs para encontrar a causa raiz de falhas e automação de testes em Python para reduzir trabalho manual e repetitivo.
 
-Fora do estágio, desenvolvo projetos próprios em diferentes stacks: o **Picped**, plataforma de comparação de preços com API em FastAPI e PostgreSQL e app em Flutter, apps Android nativos em Kotlin e Java, um jogo em Unity/C# e, no momento, um app de leitura com IA.
+Fora do estágio, desenvolvo projetos próprios em diferentes stacks: o **Picped**, plataforma de comparação de preços com API em FastAPI e PostgreSQL e app em Flutter, o **AquaAlerta**, app em Flutter e Supabase que avisa sobre cheia e fumaça na Amazônia, apps Android nativos em Kotlin e Java, um jogo em Unity/C# e, no momento, um app de leitura com IA.
 
 <img src="assets/cacabugs.svg" width="100%" alt="Animação: uma lupa persegue um bug pixelado até ele virar 'bug corrigido'. Modo caça-bugs ativado desde junho de 2026." />
 
@@ -31,6 +31,12 @@ Fora do estágio, desenvolvo projetos próprios em diferentes stacks: o **Picped
 
 API REST autoral em **FastAPI e PostgreSQL** e app Android em **Flutter**: os usuários registram preços, o GPS confirma que estão no mercado e a API mostra onde cada produto ou a lista inteira sai mais barato. Feito em equipe com [Luís San Martin](https://github.com/OSan-Martin).
 
+<a href="https://github.com/AndreFecury/aqualerta"><img src="assets/aqualerta.svg" width="100%" alt="AquaAlerta, projeto em destaque: app Android de alerta de cheia e de fumaça para a Amazônia, em Flutter e Supabase. Dados de rio, chuva, qualidade do ar e satélite. 222 testes em Dart e 36 em SQL." /></a>
+
+### [AquaAlerta](https://github.com/AndreFecury/aqualerta) · alerta de cheia e de fumaça na Amazônia
+
+App Android em **Flutter** com backend em **Supabase e PostgreSQL**: acompanha o nível dos rios (ANA), a chuva (CEMADEN), a água vista por satélite (Sentinel-1) e a qualidade do ar (IQAr), e avisa no celular. Quando o sensor para, o cartão diz **"sem medição"** em vez de mostrar número velho. [Baixe o APK no site](https://andrefecury.github.io/Aqualerta/).
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -39,27 +45,20 @@ API REST autoral em **FastAPI e PostgreSQL** e app Android em **Flutter**: os us
       <p>App Android nativo em <b>Kotlin</b> que guarda o QR Code da catraca da faculdade e o mostra em tela cheia, offline.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://andrefecury.github.io/#projetos">AquAlerta</a></h3>
-      <a href="https://andrefecury.github.io/#projetos"><img src="assets/aqualerta.svg" width="100%" alt="AquAlerta: app de monitoramento e alerta de enchentes em Manaus, em Flutter" /></a>
-      <p>App em <b>Flutter</b> com mapas que avisa quem mora em Manaus quando o rio ameaça subir. <sub><img src="assets/ic-lock.svg" height="14" align="absmiddle" alt="" /> privado</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/AndreFecury/Cubo-Magico-3D">Cubo mágico 3D</a></h3>
       <a href="https://github.com/AndreFecury/Cubo-Magico-3D"><img src="assets/cubo.svg" width="100%" alt="Cubo mágico 3D para Android, em Java" /></a>
       <p>Cubo mágico 3x3 interativo em 3D para Android, em <b>Java</b>: as faces giram com o toque.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/AndreFecury/Jogo-de-Terror-3D">Jogo de terror 3D</a></h3>
       <a href="https://github.com/AndreFecury/Jogo-de-Terror-3D"><img src="assets/jogo.svg" width="100%" alt="Jogo de terror 3D em Unity e C#" /></a>
       <p>Jogo de terror em primeira pessoa feito na <b>Unity</b> com <b>C#</b>.</p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
+    <td width="50%" valign="top">
       <h3><a href="https://andrefecury.github.io/#projetos">BookMind AI</a> <sub>em criação</sub></h3>
-      <a href="https://andrefecury.github.io/#projetos"><img src="assets/bookmind.svg" width="50%" alt="BookMind AI: app de leitura com inteligência artificial, em criação" /></a>
+      <a href="https://andrefecury.github.io/#projetos"><img src="assets/bookmind.svg" width="100%" alt="BookMind AI: app de leitura com inteligência artificial, em criação" /></a>
       <p>App de leitura com inteligência artificial, a missão atual fora do estágio. <sub><img src="assets/ic-lock.svg" height="14" align="absmiddle" alt="" /> privado</sub></p>
     </td>
   </tr>
