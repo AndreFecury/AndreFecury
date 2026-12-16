@@ -1,70 +1,72 @@
-<a href="https://andrefecury.github.io"><img src="assets/hero-v2.svg" width="100%" alt="Cena pixelada de Manaus ao pôr do sol: André Fecury, QA Tester no Sidia (Samsung), sentado na beira do rio com o notebook caçando bugs" /></a>
+<a href="https://andrefecury.github.io"><img src="assets/hero-v2.svg" width="100%" alt="Cena pixelada de Manaus ao pôr do sol: André Fecury, desenvolvedor Android e backend (Kotlin, Java/Spring, Flutter), sentado na beira do rio com o notebook caçando bugs" /></a>
 
-<img src="assets/ficha-v2.svg" width="100%" alt="Ficha do jogador: classe QA Tester (estagiário), guilda Sidia · Samsung, base Manaus, missão atual BookMind AI. Faculdade: 4 de 8 semestres." />
+<img src="assets/ficha-v2.svg" width="100%" alt="Ficha do jogador: classe desenvolvedor Android, guilda Sidia · Samsung (estágio de QA), base Manaus, missão atual BookMind AI. Faculdade: 4 de 8 semestres." />
 
 ## <img src="assets/ic-sobre.svg" height="32" align="absmiddle" alt="" /> Sobre mim
 
-Sou estudante de **Ciência da Computação na UNIP** em Manaus e estagiário de **Software QA & Testes no Sidia**, instituto de P&D que desenvolve tecnologia para a **Samsung**.
+Sou estudante de **Ciência da Computação na UNIP** em Manaus e desenvolvo **apps Android** (Kotlin, Java e Flutter) e **backends** (Spring, FastAPI, Supabase e PostgreSQL). Gosto de resolver problemas reais, como avisar quem mora perto do rio quando ele vai subir.
 
-No estágio trabalho com validação de firmware Android: testes funcionais e de regressão em atualizações OTA, análise de logs para encontrar a causa raiz de falhas e automação de testes em Python para reduzir trabalho manual e repetitivo.
-
-Fora do estágio, desenvolvo projetos próprios em diferentes stacks: o **Picped**, plataforma de comparação de preços com API em FastAPI e PostgreSQL e app em Flutter, o **AquaAlerta**, app em Flutter e Supabase que avisa sobre cheia e fumaça na Amazônia, apps Android nativos em Kotlin e Java, um jogo em Unity/C# e, no momento, um app de leitura com IA.
+Em paralelo, sou estagiário de **QA de software no Sidia** (Samsung): valido firmware Android, analiso logs para achar a causa raiz de falhas e automatizo testes em Python. Por trabalhar com testes, levo essa mentalidade para os meus projetos: escrevo código pensando em como vou testá-lo.
 
 <img src="assets/cacabugs.svg" width="100%" alt="Animação: uma lupa persegue um bug pixelado até ele virar 'bug corrigido'. Modo caça-bugs ativado desde junho de 2026." />
 
-## <img src="assets/ic-missao.svg" height="32" align="absmiddle" alt="" /> Missão atual: Sidia · Samsung
-
-| Atividade | Na prática |
-|---|---|
-| <img src="assets/ic-teste.svg" width="28" height="28" align="absmiddle" alt="" /> Testes funcionais e de regressão | Valido builds de firmware e garanto que correções não quebram funcionalidades existentes |
-| <img src="assets/ic-casos.svg" width="28" height="28" align="absmiddle" alt="" /> Casos de teste | Escrevo e mantenho casos de teste a partir dos requisitos de cada feature |
-| <img src="assets/ic-auto.svg" width="28" height="28" align="absmiddle" alt="" /> Automação com Python | Scripts que executam testes repetitivos e coletam resultados automaticamente |
-| <img src="assets/ic-logs.svg" width="28" height="28" align="absmiddle" alt="" /> Análise de logs e causa raiz | Investigo logs do sistema para isolar a origem dos defeitos e reportá-los com precisão |
-| <img src="assets/ic-firmware.svg" width="28" height="28" align="absmiddle" alt="" /> Validação de firmware (FOTA/FUS) | Verifico a integridade e o comportamento das atualizações enviadas aos dispositivos |
-| <img src="assets/ic-times.svg" width="28" height="28" align="absmiddle" alt="" /> Times ágeis (Scrum) | Atuo junto às equipes de hardware e software no ciclo de desenvolvimento |
-
 ## <img src="assets/ic-fases.svg" height="32" align="absmiddle" alt="" /> Projetos em destaque
-
-<a href="https://github.com/AndreFecury/Picped"><img src="assets/picped.svg" width="100%" alt="Picped, projeto em destaque: compara preços de supermercados em Manaus com dados da comunidade validados pelo GPS; API REST autoral em FastAPI e PostgreSQL e app Android em Flutter. 135 testes, 46 endpoints, CI verde." /></a>
-
-### [Picped](https://github.com/AndreFecury/Picped) · comparador de preços de supermercados
-
-API REST autoral em **FastAPI e PostgreSQL** e app Android em **Flutter**: os usuários registram preços, o GPS confirma que estão no mercado e a API mostra onde cada produto ou a lista inteira sai mais barato. Feito em equipe com [Luís San Martin](https://github.com/OSan-Martin).
 
 <a href="https://github.com/AndreFecury/aqualerta"><img src="assets/aqualerta.svg" width="100%" alt="AquaAlerta, projeto em destaque: app Android de alerta de cheia e de fumaça para a Amazônia, em Flutter e Supabase. Dados de rio, chuva, qualidade do ar e satélite. 222 testes em Dart e 36 em SQL." /></a>
 
 ### [AquaAlerta](https://github.com/AndreFecury/aqualerta) · alerta de cheia e de fumaça na Amazônia
 
-App Android em **Flutter** com backend em **Supabase e PostgreSQL**: acompanha o nível dos rios (ANA), a chuva (CEMADEN), a água vista por satélite (Sentinel-1) e a qualidade do ar (IQAr), e avisa no celular. Quando o sensor para, o cartão diz **"sem medição"** em vez de mostrar número velho. [Baixe o APK no site](https://andrefecury.github.io/Aqualerta/).
+Projeto em equipe da faculdade, no qual sou o desenvolvedor principal.
+
+- **Problema:** os dados de rio, chuva e qualidade do ar existem, mas ficam espalhados, e quem mora perto do rio nem sempre recebe o número certo na hora certa.
+- **Stack:** Flutter e Dart no app Android; Supabase, PostgreSQL/PostGIS, `pg_cron` e Edge Functions em Deno no backend.
+- **Resultado:** 222 testes em Dart, 36 suítes de teste SQL e 29 migrações. Quando o sensor para, o cartão mostra **"sem medição"** em vez de um número velho. [Baixe o APK no site](https://andrefecury.github.io/Aqualerta/).
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/AndreFecury/QR-Acesso">QR Acesso</a></h3>
       <a href="https://github.com/AndreFecury/QR-Acesso"><img src="assets/qracesso.svg" width="100%" alt="QR Acesso: guarda o QR Code da catraca da faculdade e mostra em tela cheia, até sem internet. Android e Kotlin." /></a>
-      <p>App Android nativo em <b>Kotlin</b> que guarda o QR Code da catraca da faculdade e o mostra em tela cheia, offline.</p>
+      <ul>
+        <li><b>Problema:</b> procurar o print da carteirinha digital na hora de passar pela catraca.</li>
+        <li><b>Stack:</b> Kotlin, Jetpack Compose, Material 3 e Google ML Kit.</li>
+        <li><b>Resultado:</b> detecta e recorta o QR Code do print offline e o abre em tela cheia, sem login e sem permissões perigosas.</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/AndreFecury/Cubo-Magico-3D">Cubo mágico 3D</a></h3>
-      <a href="https://github.com/AndreFecury/Cubo-Magico-3D"><img src="assets/cubo.svg" width="100%" alt="Cubo mágico 3D para Android, em Java" /></a>
-      <p>Cubo mágico 3x3 interativo em 3D para Android, em <b>Java</b>: as faces giram com o toque.</p>
+      <h3><a href="https://andrefecury.github.io/#projetos">BookMind AI</a> <sub>em criação</sub></h3>
+      <a href="https://andrefecury.github.io/#projetos"><img src="assets/bookmind.svg" width="100%" alt="BookMind AI: leitor de livros com inteligência artificial que explica o trecho selecionado, em React Native, Node e PostgreSQL com pgvector. Em criação." /></a>
+      <ul>
+        <li><b>Problema:</b> ler um livro difícil e travar em um trecho sem ter a quem perguntar.</li>
+        <li><b>Stack:</b> React Native, Node e PostgreSQL com pgvector.</li>
+        <li><b>Resultado:</b> em desenvolvimento, ainda sem versão publicada. <sub><img src="assets/ic-lock.svg" height="14" align="absmiddle" alt="" /> privado</sub></li>
+      </ul>
     </td>
   </tr>
+</table>
+
+### Projetos em equipe
+
+<a href="https://github.com/AndreFecury/Picped"><img src="assets/picped.svg" width="100%" alt="Picped: compara preços de supermercados em Manaus com dados da comunidade validados pelo GPS; API REST em FastAPI e PostgreSQL e app Android em Flutter. 135 testes, 46 endpoints, CI verde." /></a>
+
+**[Picped](https://github.com/AndreFecury/Picped)**: comparador de preços de supermercados de Manaus, com API em **FastAPI e PostgreSQL** e app Android em **Flutter**. Feito em equipe com [Luís San Martin](https://github.com/OSan-Martin).
+
+### Primeiros projetos e faculdade
+
+<table>
   <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AndreFecury/Cubo-Magico-3D">Cubo mágico 3D</a></h3>
+      <a href="https://github.com/AndreFecury/Cubo-Magico-3D"><img src="assets/cubo.svg" width="100%" alt="Cubo mágico 3D para Android, feito no MIT App Inventor" /></a>
+      <p>Cubo mágico 3x3 interativo em 3D para Android, feito no <b>MIT App Inventor</b>: as faces giram com o toque.</p>
+    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/AndreFecury/Jogo-de-Terror-3D">Jogo de terror 3D</a></h3>
       <a href="https://github.com/AndreFecury/Jogo-de-Terror-3D"><img src="assets/jogo.svg" width="100%" alt="Jogo de terror 3D em Unity e C#" /></a>
       <p>Jogo de terror em primeira pessoa feito na <b>Unity</b> com <b>C#</b>.</p>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://andrefecury.github.io/#projetos">BookMind AI</a> <sub>em criação</sub></h3>
-      <a href="https://andrefecury.github.io/#projetos"><img src="assets/bookmind.svg" width="100%" alt="BookMind AI: app de leitura com inteligência artificial, em criação" /></a>
-      <p>App de leitura com inteligência artificial, a missão atual fora do estágio. <sub><img src="assets/ic-lock.svg" height="14" align="absmiddle" alt="" /> privado</sub></p>
-    </td>
   </tr>
 </table>
-
-### Da faculdade
 
 <table>
   <tr>
@@ -83,13 +85,21 @@ App Android em **Flutter** com backend em **Supabase e PostgreSQL**: acompanha o
   </tr>
 </table>
 
+## <img src="assets/ic-missao.svg" height="32" align="absmiddle" alt="" /> Missão atual: Sidia · Samsung
+
+| Atividade | Na prática |
+|---|---|
+| <img src="assets/ic-teste.svg" width="28" height="28" align="absmiddle" alt="" /> Testes e validação de firmware | Testes funcionais e de regressão em atualizações OTA (FOTA/FUS) de dispositivos Android |
+| <img src="assets/ic-logs.svg" width="28" height="28" align="absmiddle" alt="" /> Análise de logs e causa raiz | Investigo logs do sistema para isolar a origem dos defeitos e reportá-los com precisão |
+| <img src="assets/ic-auto.svg" width="28" height="28" align="absmiddle" alt="" /> Automação com Python | Scripts que executam testes repetitivos e coletam resultados, em times ágeis (Scrum) |
+
 ## <img src="assets/ic-mapa.svg" height="32" align="absmiddle" alt="" /> Mapa da jornada
 
 <img src="assets/mapa-v3.svg" width="100%" alt="Mapa da jornada. Mundo 1, projetos: início na UNIP (fev 2025), AES (dez 2025), cubo 3D e jogo em Unity (mar 2026), AquAlerta (mai 2026) e BookMind AI, em criação. Mundo 2, em destaque: Sidia · Samsung, estágio de QA desde jun 2026." />
 
 ## <img src="assets/ic-inventario.svg" height="32" align="absmiddle" alt="" /> Inventário
 
-<img src="assets/conquistas.svg" width="100%" alt="Conquistas desbloqueadas: Python, testes, regressão, FOTA/FUS, logs, Android, Flutter, Unity, Java, C#, SQL, Docker, Git, Scrum e inglês." />
+<img src="assets/conquistas.svg" width="100%" alt="Conquistas desbloqueadas, desenvolvimento primeiro: Kotlin, Java, Spring, Flutter, Python, SQL, Docker, Git, Android, Unity, C#. Depois, QA: testes, regressão, FOTA/FUS, logs, Scrum e inglês." />
 
 ## <img src="assets/ic-contato.svg" height="32" align="absmiddle" alt="" /> Player 2, aperte start
 
