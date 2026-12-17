@@ -37,7 +37,7 @@ Em paralelo, sou estagiário de **QA de software no Sidia** (Samsung): valido fi
       <ul>
         <li><b>Problema:</b> ler um livro difícil e travar em um trecho sem ter a quem perguntar.</li>
         <li><b>Stack:</b> React Native, Node e PostgreSQL com pgvector.</li>
-        <li><b>Resultado:</b> em desenvolvimento, ainda sem versão publicada. <sub><img src="assets/ic-lock.svg" height="14" align="absmiddle" alt="" /> privado</sub></li>
+        <li><b>Resultado:</b> em desenvolvimento, ainda sem versão publicada.</li>
       </ul>
     </td>
   </tr>
@@ -48,12 +48,12 @@ Em paralelo, sou estagiário de **QA de software no Sidia** (Samsung): valido fi
       <ul>
         <li><b>Problema:</b> liberar uma atualização para todos os aparelhos de uma vez e só descobrir depois que ela quebra.</li>
         <li><b>Stack:</b> Java, Spring Boot e PostgreSQL no servidor; Kotlin, Jetpack Compose, Room e WorkManager no app de console.</li>
-        <li><b>Resultado:</b> libera por percentual da frota e pausa sozinho acima de 10% de falha. Na simulação com 35% de falha, pausou depois de 50 relatórios. 43 testes no servidor e 23 no app, verdes no CI. O app roda no emulador e funciona sem internet. <sub><img src="assets/ic-lock.svg" height="14" align="absmiddle" alt="" /> privado</sub></li>
+        <li><b>Resultado:</b> libera por percentual da frota e pausa sozinho acima de 10% de falha. Na simulação com 35% de falha, pausou depois de 50 relatórios. 43 testes no servidor e 23 no app, verdes no CI. O app roda no emulador e funciona sem internet.</li>
       </ul>
     </td>
     <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/AndreFecury/ota-console">ota-console</a> <sub>no emulador</sub></h3>
-      <a href="https://github.com/AndreFecury/ota-console"><img src="assets/ota-console.gif" width="220" alt="Gravação do app ota-console no emulador: lista de rollouts, um rollout pausado sozinho pelo servidor e uma pausa feita sem internet que é enviada quando a rede volta." /></a>
+      <a href="https://github.com/AndreFecury/ota-console"><img src="assets/ota-console.svg" width="230" alt="Gravação do app ota-console no emulador, em modo escuro, dentro de uma moldura de celular em pixel art: lista de rollouts, um rollout pausado sozinho pelo servidor e uma retomada feita sem internet que é enviada quando a rede volta." /></a>
     </td>
   </tr>
 </table>
