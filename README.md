@@ -41,6 +41,21 @@ Em paralelo, sou estagiário de **QA de software no Sidia** (Samsung): valido fi
       </ul>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AndreFecury/ota-server">Servidor OTA</a> <sub>+ <a href="https://github.com/AndreFecury/ota-console">ota-console</a></sub></h3>
+      <a href="https://github.com/AndreFecury/ota-server"><img src="assets/ota.svg" width="100%" alt="OTA Server: servidor que libera atualizações de aparelhos por etapas e pausa sozinho quando muitos falham, em Java, Spring Boot e PostgreSQL, com app de console em Kotlin." /></a>
+      <ul>
+        <li><b>Problema:</b> liberar uma atualização para todos os aparelhos de uma vez e só descobrir depois que ela quebra.</li>
+        <li><b>Stack:</b> Java, Spring Boot e PostgreSQL no servidor; Kotlin, Jetpack Compose, Room e WorkManager no app de console.</li>
+        <li><b>Resultado:</b> libera por percentual da frota e pausa sozinho acima de 10% de falha. Na simulação com 35% de falha, pausou depois de 50 relatórios. 43 testes no servidor e 23 no app, verdes no CI. O app roda no emulador e funciona sem internet. <sub><img src="assets/ic-lock.svg" height="14" align="absmiddle" alt="" /> privado</sub></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3><a href="https://github.com/AndreFecury/ota-console">ota-console</a> <sub>no emulador</sub></h3>
+      <a href="https://github.com/AndreFecury/ota-console"><img src="assets/ota-console.gif" width="220" alt="Gravação do app ota-console no emulador: lista de rollouts, um rollout pausado sozinho pelo servidor e uma pausa feita sem internet que é enviada quando a rede volta." /></a>
+    </td>
+  </tr>
 </table>
 
 ### Outros projetos
