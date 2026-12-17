@@ -16,8 +16,6 @@ Em paralelo, sou estagiário de **QA de software no Sidia** (Samsung): valido fi
 
 ### [AquaAlerta](https://github.com/AndreFecury/aqualerta) · alerta de cheia e de fumaça na Amazônia
 
-Projeto em equipe da faculdade, no qual sou o desenvolvedor principal.
-
 - **Problema:** os dados de rio, chuva e qualidade do ar existem, mas ficam espalhados, e quem mora perto do rio nem sempre recebe o número certo na hora certa.
 - **Stack:** Flutter e Dart no app Android; Supabase, PostgreSQL/PostGIS, `pg_cron` e Edge Functions em Deno no backend.
 - **Resultado:** 222 testes em Dart, 36 suítes de teste SQL e 29 migrações. Quando o sensor para, o cartão mostra **"sem medição"** em vez de um número velho. [Baixe o APK no site](https://andrefecury.github.io/Aqualerta/).
@@ -45,11 +43,11 @@ Projeto em equipe da faculdade, no qual sou o desenvolvedor principal.
   </tr>
 </table>
 
-### Projetos em equipe
+### Outros projetos
 
 <a href="https://github.com/AndreFecury/Picped"><img src="assets/picped.svg" width="100%" alt="Picped: compara preços de supermercados em Manaus com dados da comunidade validados pelo GPS; API REST em FastAPI e PostgreSQL e app Android em Flutter. 135 testes, 46 endpoints, CI verde." /></a>
 
-**[Picped](https://github.com/AndreFecury/Picped)**: comparador de preços de supermercados de Manaus, com API em **FastAPI e PostgreSQL** e app Android em **Flutter**. Feito em equipe com [Luís San Martin](https://github.com/OSan-Martin).
+**[Picped](https://github.com/AndreFecury/Picped)**: comparador de preços de supermercados de Manaus, com API em **FastAPI e PostgreSQL** e app Android em **Flutter**.
 
 ### Primeiros projetos e faculdade
 
